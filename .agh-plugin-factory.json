@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "deeptide",
+  "version": "0.11.8",
+  "canonicalId": "npm:deeptide@0.11.8",
+  "originRepo": "paean-ai/deeptide",
+  "sourceDigest": "sha256:6444ca7197377705206b48a5674d891afae9a2142df340b003daf1e89720baa1",
+  "candidateDigest": "sha256:374dd40aa5f2a09f328b00a28447dbcddabf443099a3269a7d007c47271963ac",
+  "updatedAt": "2026-12-18T15:26:36.385Z"
+}
